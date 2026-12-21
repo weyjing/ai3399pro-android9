@@ -1,0 +1,7 @@
+*.img
+*.zip
+*.tgz
+*.part-*
+*.log
+.DS_Store
+__pycache__/
